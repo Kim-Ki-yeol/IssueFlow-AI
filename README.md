@@ -7,7 +7,7 @@ IssueFlow AI는 GitHub 이슈를 한곳에서 관리하고, 사용자가 직접 
 
 ## 시스템 아키텍처
 
-![IssueFlow AI 시스템 아키텍처](docs/architecture/issueflow-architecture.svg)
+![IssueFlow AI 시스템 아키텍처](docs/architecture/issueflow-architecture.png)
 
 다이어그램은 실제 웹앱의 브라우저·Vercel·Flask 연결과 GitHub, OpenAI, Neon PostgreSQL, Discord 간 데이터 흐름을 나타냅니다. 로컬 개발 시에는 Neon 대신 SQLite를 사용합니다.
 
